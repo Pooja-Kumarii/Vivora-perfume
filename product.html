@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurevia Eau de Parfum | Vivora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="logo">VIVORA</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail" style="padding: 150px 5% 100px; display: flex; gap: 80px; flex-wrap: wrap; align-items: center;">
+        <div class="product-image-container" style="flex: 1; min-width: 350px; text-align: center;">
+            <div class="glass" style="padding: 20px; border-radius: 30px; display: inline-block; overflow: hidden;">
+                <img src="assets/images/product_main.webp" alt="Aurevia Bottle" id="main-product-img" style="width: 100%; max-width: 550px; border-radius: 20px; transition: transform 0.5s ease;">
+            </div>
+        </div>
+        
+        <div class="product-info" style="flex: 1; min-width: 350px;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 10px;">Aurevia</h1>
+            <h2 style="font-size: 1.5rem; color: #666; margin-bottom: 20px; font-family: var(--font-body); font-weight: 400;">Vivora Eau de Parfum</h2>
+            <p class="price" style="font-size: 2rem; font-weight: 600; color: var(--soft-pink); margin-bottom: 30px;">3500Rs</p>
+            
+            <p style="margin-bottom: 40px; font-size: 1.1rem; color: #444;">
+                Aurevia is a vibrant, multi-faceted fragrance that captures the essence of pure joy. 
+                Designed for the modern individual who radiates confidence and positivity. 
+                The scent opens with a burst of sun-drenched citrus, leading into a playful heart of floral candy, 
+                and settling into a sophisticated base of creamy vanilla and soft musk.
+            </p>
+
+            <div class="fragrance-notes" style="margin-bottom: 40px;">
+                <h3 style="margin-bottom: 20px;">Fragrance Notes</h3>
+                <div style="display: flex; gap: 20px;">
+                    <div class="note-card glass" style="padding: 15px 25px; text-align: center; flex: 1;">
+                        <span style="display: block; font-size: 0.8rem; text-transform: uppercase; color: #888;">Top</span>
+                        <strong style="color: var(--soft-pink);">Fruity Citrus</strong>
+                    </div>
+                    <div class="note-card glass" style="padding: 15px 25px; text-align: center; flex: 1;">
+                        <span style="display: block; font-size: 0.8rem; text-transform: uppercase; color: #888;">Middle</span>
+                        <strong style="color: var(--soft-blue);">Floral Candy</strong>
+                    </div>
+                    <div class="note-card glass" style="padding: 15px 25px; text-align: center; flex: 1;">
+                        <span style="display: block; font-size: 0.8rem; text-transform: uppercase; color: #888;">Base</span>
+                        <strong style="color: var(--soft-purple);">Musk & Vanilla</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="purchase-actions" style="display: flex; gap: 20px; align-items: center;">
+                <div class="quantity-selector" style="display: flex; align-items: center; border: 1px solid #ddd; border-radius: 50px; padding: 5px 15px;">
+                    <button style="background: none; border: none; font-size: 1.2rem; cursor: pointer; padding: 10px;">-</button>
+                    <input type="number" value="1" style="width: 40px; text-align: center; border: none; font-weight: 600; font-size: 1.1rem;">
+                    <button style="background: none; border: none; font-size: 1.2rem; cursor: pointer; padding: 10px;">+</button>
+                </div>
+                <a href="cart.html" class="btn btn-primary" style="flex: 1; text-align: center;">Add to Cart</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo" style="margin-bottom: 20px;">VIVORA</div>
+                <p>Expressing modern joy through the art of fragrance.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="shipping.html">Shipping & Delivery</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons" style="display: flex; gap: 15px; font-size: 1.5rem;">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vivora Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Image Zoom Effect
+        const img = document.getElementById('main-product-img');
+        const container = img.parentElement;
+
+        container.addEventListener('mousemove', (e) => {
+            const x = e.clientX - container.offsetLeft;
+            const y = e.clientY - container.offsetTop;
+            
+            img.style.transformOrigin = `${x}px ${y}px`;
+            img.style.transform = "scale(1.5)";
+        });
+
+        container.addEventListener('mouseleave', () => {
+            img.style.transform = "scale(1)";
+        });
+    </script>
+<script src="script.js"></script>
+</body>
+</html>

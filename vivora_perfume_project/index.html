@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivora | Aurevia Eau de Parfum</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">VIVORA</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            <div class="menu-toggle" id="mobile-menu"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="assets/videos/video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Aurevia Vivora</h1>
+            <p class="hero-subtitle">A fragrance that feels like color, joy, and confidence</p>
+            <a href="product.html" class="btn btn-primary">Explore Now</a>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Brand Intro -->
+    <section class="brand-intro" style="padding: var(--section-padding); text-align: center; background: #fff;">
+        <div class="container">
+            <h2 style="font-size: 3rem; margin-bottom: 30px;">The Essence of Joy</h2>
+            <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #666;">
+                Vivora is more than just a fragrance; it's an expression of modern elegance and youthful spirit. 
+                Aurevia Eau de Parfum captures the vibrant energy of a blooming garden at sunrise, 
+                blending citrus freshness with floral sweetness and a warm, lingering base.
+            </p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" style="padding: var(--section-padding); background: #fdfdfd;">
+        <div class="feature-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+            <div class="feature-card glass" style="padding: 40px; text-align: center;">
+                <i class="fa-solid fa-clock" style="font-size: 2.5rem; color: var(--soft-pink); margin-bottom: 20px;"></i>
+                <h3>Long Lasting</h3>
+                <p>Stay fresh and vibrant for over 12 hours with our concentrated formula.</p>
+            </div>
+            <div class="feature-card glass" style="padding: 40px; text-align: center;">
+                <i class="fa-solid fa-gem" style="font-size: 2.5rem; color: var(--soft-blue); margin-bottom: 20px;"></i>
+                <h3>Premium Quality</h3>
+                <p>Crafted with the finest ingredients sourced from Grasse, France.</p>
+            </div>
+            <div class="feature-card glass" style="padding: 40px; text-align: center;">
+                <i class="fa-solid fa-leaf" style="font-size: 2.5rem; color: var(--soft-purple); margin-bottom: 20px;"></i>
+                <h3>Modern Scent</h3>
+                <p>A unique blend designed for the bold, the playful, and the confident.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Preview -->
+    <section class="product-preview" style="padding: var(--section-padding); display: flex; align-items: center; gap: 50px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+            <img src="assets/images/product_secondary.png" alt="Aurevia Bottle" style="width: 100%; max-width: 400px; margin: 0 auto; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+        </div>
+        <div style="flex: 1; min-width: 300px;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Aurevia Eau de Parfum</h2>
+            <p style="margin-bottom: 30px; color: #666;">Experience the magic of Aurevia. A symphony of fruity citrus, floral candy, and warm vanilla that dances on your skin.</p>
+            <ul style="margin-bottom: 40px;">
+                <li style="margin-bottom: 10px;"><i class="fa-solid fa-check" style="color: var(--soft-pink); margin-right: 10px;"></i> 50ml / 1.7 fl.oz</li>
+                <li style="margin-bottom: 10px;"><i class="fa-solid fa-check" style="color: var(--soft-pink); margin-right: 10px;"></i> Cruelty-Free & Vegan</li>
+                <li style="margin-bottom: 10px;"><i class="fa-solid fa-check" style="color: var(--soft-pink); margin-right: 10px;"></i> Sustainable Packaging</li>
+            </ul>
+            <a href="product.html" class="btn btn-primary">View Details</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo" style="margin-bottom: 20px;">VIVORA</div>
+                <p>Expressing modern joy through the art of fragrance.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="shipping.html">Shipping & Delivery</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons" style="display: flex; gap: 15px; font-size: 1.5rem;">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Vivora Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
